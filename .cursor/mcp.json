@@ -1,0 +1,16 @@
+{
+    "mcpServers": {
+      "locofy": {
+        "args": [
+          "-y",
+          "@locofy/mcp@latest"
+        ],
+        "command": "npx",
+        "env": {
+          "PERSONAL_ACCESS_TOKEN": "lpat_v1_XvFJJ25XeAHjrl-nRW2FfhfEjgZCbN2_s5I-TtncSIgHFPKO1239_BJpM7O5KBUenj3oE9iW8Nh35Wy7iT0epG1rqjIlAQK6D1qIZy8JOzEOnd63x6mYtLP-d-0-awL72O0oKQk=",
+          "PROJECT_ID": "3CI9aBySaabdY7MzkCHPKDky1wx",
+          "IDE_SOURCE": "cursor"
+        }
+      }
+    }
+  }
